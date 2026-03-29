@@ -1,0 +1,11 @@
+A simple program that renders mandelbrot fractal, mouse click anywhere to zoom-in.
+
+Dependencies: SDL2 for cpu version and SFML for gpu version
+
+To compile the CPU version run:
+
+    make cpu
+
+To compile the GPU version run:
+
+    make gpu
